@@ -1,0 +1,36 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.778788",
+   "Default View_TopLeft":"-530,0",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
+#  -string -flagsOSRD
+preplace port port-id_clk -pg 1 -lvl 0 -x 0 -y 160 -defaultsOSRD
+preplace portBus led -pg 1 -lvl 4 -x 900 -y 330 -defaultsOSRD
+preplace inst viterbi_sys_0 -pg 1 -lvl 2 -x 520 -y 210 -defaultsOSRD
+preplace inst vio_0 -pg 1 -lvl 1 -x 210 -y 540 -defaultsOSRD
+preplace inst ila_0 -pg 1 -lvl 3 -x 790 -y 170 -defaultsOSRD
+preplace netloc clk_1 1 0 3 20 160 340 30 690J
+preplace netloc viterbi_sys_0_led 1 2 2 NJ 330 NJ
+preplace netloc vio_0_probe_out0 1 1 1 340 180n
+preplace netloc vio_0_probe_out1 1 1 1 350 200n
+preplace netloc vio_0_probe_out2 1 1 1 360 220n
+preplace netloc vio_0_probe_out3 1 1 1 370 240n
+preplace netloc vio_0_probe_out4 1 1 1 380 260n
+preplace netloc viterbi_sys_0_data_out 1 0 3 70 410 NJ 410 690
+preplace netloc viterbi_sys_0_err_count 1 0 3 80 420 NJ 420 680
+preplace netloc viterbi_sys_0_ok 1 0 3 50 20 NJ 20 660
+preplace netloc viterbi_sys_0_msg_out 1 0 3 30 10 NJ 10 700
+preplace netloc viterbi_sys_0_frame_cnt 1 0 3 60 400 NJ 400 670
+preplace netloc viterbi_sys_0_fail_cnt 1 0 3 40 390 NJ 390 660
+preplace netloc viterbi_sys_0_start 1 2 1 N 90
+preplace netloc viterbi_sys_0_done 1 2 1 N 110
+preplace netloc viterbi_sys_0_data_reg 1 2 1 N 130
+preplace netloc viterbi_sys_0_tx_bits 1 2 1 N 150
+preplace netloc viterbi_sys_0_noise_bits 1 2 1 N 170
+preplace netloc viterbi_sys_0_rx_bits 1 2 1 N 190
+levelinfo -pg 1 0 210 520 790 900
+pagesize -pg 1 -db -bbox -sgen -70 0 1000 660
+"
+}
+

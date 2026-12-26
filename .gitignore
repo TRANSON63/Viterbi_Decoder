@@ -1,0 +1,22 @@
+.Xil/
+vivado*.jou
+vivado*.log
+vivado_pid*.str
+*.str
+*.backup.*
+
+# Thu muc sinh tu dong cua Vivado
+viterbi_bd.cache/
+viterbi_bd.gen/
+viterbi_bd.hw/
+viterbi_bd.ip_user_files/
+viterbi_bd.runs/
+viterbi_bd.sim/
+
+# Truong hop day tu thu muc cha
+viterbi_bd/viterbi_bd.cache/
+viterbi_bd/viterbi_bd.gen/
+viterbi_bd/viterbi_bd.hw/
+viterbi_bd/viterbi_bd.ip_user_files/
+viterbi_bd/viterbi_bd.runs/
+viterbi_bd/viterbi_bd.sim/

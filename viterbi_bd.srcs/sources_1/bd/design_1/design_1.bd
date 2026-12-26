@@ -1,0 +1,357 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x25780655016AEFB1",
+      "device": "xc7a35ticsg324-1L",
+      "gen_directory": "../../../../viterbi_bd.gen/sources_1/bd/design_1",
+      "name": "design_1",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2022.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "viterbi_sys_0": "",
+      "vio_0": "",
+      "ila_0": ""
+    },
+    "ports": {
+      "clk": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "design_1_clk",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "led": {
+        "direction": "O",
+        "left": "3",
+        "right": "0"
+      }
+    },
+    "components": {
+      "viterbi_sys_0": {
+        "vlnv": "xilinx.com:module_ref:viterbi_sys:1.0",
+        "xci_name": "design_1_viterbi_sys_0_0",
+        "xci_path": "ip\\design_1_viterbi_sys_0_0\\design_1_viterbi_sys_0_0.xci",
+        "inst_hier_path": "viterbi_sys_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "viterbi_sys",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_1_clk",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "vio_rst": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "vio_send_char": {
+            "direction": "I"
+          },
+          "vio_send_str": {
+            "direction": "I"
+          },
+          "vio_data": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "vio_mode": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "start": {
+            "direction": "O"
+          },
+          "done": {
+            "direction": "O"
+          },
+          "data_reg": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "tx_bits": {
+            "direction": "O",
+            "left": "19",
+            "right": "0"
+          },
+          "noise_bits": {
+            "direction": "O",
+            "left": "19",
+            "right": "0"
+          },
+          "rx_bits": {
+            "direction": "O",
+            "left": "19",
+            "right": "0"
+          },
+          "data_out": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "err_count": {
+            "direction": "O",
+            "left": "4",
+            "right": "0"
+          },
+          "ok": {
+            "direction": "O"
+          },
+          "msg_out": {
+            "direction": "O",
+            "left": "87",
+            "right": "0"
+          },
+          "frame_cnt": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "fail_cnt": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "led": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          }
+        }
+      },
+      "vio_0": {
+        "vlnv": "xilinx.com:ip:vio:3.0",
+        "xci_name": "design_1_vio_0_0",
+        "xci_path": "ip\\design_1_vio_0_0\\design_1_vio_0_0.xci",
+        "inst_hier_path": "vio_0",
+        "parameters": {
+          "C_NUM_PROBE_IN": {
+            "value": "6"
+          },
+          "C_NUM_PROBE_OUT": {
+            "value": "5"
+          },
+          "C_PROBE_OUT0_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE_OUT1_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE_OUT2_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE_OUT3_WIDTH": {
+            "value": "8"
+          },
+          "C_PROBE_OUT4_WIDTH": {
+            "value": "4"
+          }
+        }
+      },
+      "ila_0": {
+        "vlnv": "xilinx.com:ip:ila:6.2",
+        "xci_name": "design_1_ila_0_0",
+        "xci_path": "ip\\design_1_ila_0_0\\design_1_ila_0_0.xci",
+        "inst_hier_path": "ila_0",
+        "parameters": {
+          "C_DATA_DEPTH": {
+            "value": "1024"
+          },
+          "C_MONITOR_TYPE": {
+            "value": "Native"
+          },
+          "C_NUM_OF_PROBES": {
+            "value": "10"
+          },
+          "C_PROBE0_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE1_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE2_WIDTH": {
+            "value": "8"
+          },
+          "C_PROBE3_WIDTH": {
+            "value": "20"
+          },
+          "C_PROBE4_WIDTH": {
+            "value": "20"
+          },
+          "C_PROBE5_WIDTH": {
+            "value": "20"
+          },
+          "C_PROBE6_WIDTH": {
+            "value": "8"
+          },
+          "C_PROBE7_WIDTH": {
+            "value": "5"
+          },
+          "C_PROBE8_WIDTH": {
+            "value": "1"
+          },
+          "C_PROBE9_WIDTH": {
+            "value": "88"
+          }
+        }
+      }
+    },
+    "nets": {
+      "clk_1": {
+        "ports": [
+          "clk",
+          "viterbi_sys_0/clk",
+          "vio_0/clk",
+          "ila_0/clk"
+        ]
+      },
+      "vio_0_probe_out0": {
+        "ports": [
+          "vio_0/probe_out0",
+          "viterbi_sys_0/vio_rst"
+        ]
+      },
+      "vio_0_probe_out1": {
+        "ports": [
+          "vio_0/probe_out1",
+          "viterbi_sys_0/vio_send_char"
+        ]
+      },
+      "vio_0_probe_out2": {
+        "ports": [
+          "vio_0/probe_out2",
+          "viterbi_sys_0/vio_send_str"
+        ]
+      },
+      "vio_0_probe_out3": {
+        "ports": [
+          "vio_0/probe_out3",
+          "viterbi_sys_0/vio_data"
+        ]
+      },
+      "vio_0_probe_out4": {
+        "ports": [
+          "vio_0/probe_out4",
+          "viterbi_sys_0/vio_mode"
+        ]
+      },
+      "viterbi_sys_0_data_out": {
+        "ports": [
+          "viterbi_sys_0/data_out",
+          "vio_0/probe_in0",
+          "ila_0/probe6"
+        ]
+      },
+      "viterbi_sys_0_data_reg": {
+        "ports": [
+          "viterbi_sys_0/data_reg",
+          "ila_0/probe2"
+        ]
+      },
+      "viterbi_sys_0_done": {
+        "ports": [
+          "viterbi_sys_0/done",
+          "ila_0/probe1"
+        ]
+      },
+      "viterbi_sys_0_err_count": {
+        "ports": [
+          "viterbi_sys_0/err_count",
+          "vio_0/probe_in1",
+          "ila_0/probe7"
+        ]
+      },
+      "viterbi_sys_0_fail_cnt": {
+        "ports": [
+          "viterbi_sys_0/fail_cnt",
+          "vio_0/probe_in5"
+        ]
+      },
+      "viterbi_sys_0_frame_cnt": {
+        "ports": [
+          "viterbi_sys_0/frame_cnt",
+          "vio_0/probe_in4"
+        ]
+      },
+      "viterbi_sys_0_led": {
+        "ports": [
+          "viterbi_sys_0/led",
+          "led"
+        ]
+      },
+      "viterbi_sys_0_msg_out": {
+        "ports": [
+          "viterbi_sys_0/msg_out",
+          "vio_0/probe_in3",
+          "ila_0/probe9"
+        ]
+      },
+      "viterbi_sys_0_noise_bits": {
+        "ports": [
+          "viterbi_sys_0/noise_bits",
+          "ila_0/probe4"
+        ]
+      },
+      "viterbi_sys_0_ok": {
+        "ports": [
+          "viterbi_sys_0/ok",
+          "vio_0/probe_in2",
+          "ila_0/probe8"
+        ]
+      },
+      "viterbi_sys_0_rx_bits": {
+        "ports": [
+          "viterbi_sys_0/rx_bits",
+          "ila_0/probe5"
+        ]
+      },
+      "viterbi_sys_0_start": {
+        "ports": [
+          "viterbi_sys_0/start",
+          "ila_0/probe0"
+        ]
+      },
+      "viterbi_sys_0_tx_bits": {
+        "ports": [
+          "viterbi_sys_0/tx_bits",
+          "ila_0/probe3"
+        ]
+      }
+    }
+  }
+}
