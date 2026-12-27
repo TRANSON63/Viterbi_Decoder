@@ -35,6 +35,33 @@ Thiết kế hệ thống mã hóa và giải mã tích chập Viterbi hard-deci
 
 ---
 
+## 3. Kết quả
+
+### 3.1. Mô phỏng (Vivado XSim, testbench 4 trường hợp, mỗi trường hợp gửi "HELLO")
+
+| TC | Kịch bản | Kết quả nhận | Bit lỗi kênh | Bit dữ liệu sai |
+|:---:|---|:---:|:---:|:---:|
+| 1 | Không lỗi | HELLO | 0 | 0 |
+| 2 | Lỗi 1 bit mỗi ký tự | HELLO | 5 | 0 |
+| 3 | 2 lỗi cách xa nhau mỗi ký tự | HELLO | 10 | 0 |
+| 4 | Lỗi chùm 4 bit liên tiếp mỗi ký tự | Sai | 20 | 5 |
+
+Bộ giải mã sửa đúng ở TC1 đến TC3. TC4 giải sai đúng như dự đoán, vì lỗi chùm vượt quá khả năng sửa được bảo đảm của mã.
+
+### 3.2. Chạy trên kit (ILA)
+
+Gửi chuỗi "HELLO WORLD" ở chế độ không lỗi: chuỗi giải mã nhận được là **HELLO WORLD**, tín hiệu `ok = 1`.
+
+### 3.3. Tài nguyên, timing và công suất (sau Implementation)
+
+| LUT | Flip-Flop | BRAM | WNS | Fmax ước tính | Công suất |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| 2480 (11,9%) | 4070 (9,8%) | 5,5 (11%) | 2,216 ns | 128,5 MHz | 0,087 W |
+
+Số liệu tính cho toàn hệ thống, gồm cả VIO, ILA và debug hub. Thiết kế đạt timing ở 100 MHz.
+
+---
+
 - Sinh viên: Trần Ngọc Sơn — MSSV: DT070239
 - Học phần: Thực tập cơ sở 2 — Học viện Kỹ thuật Mật mã
 - GVHD: ThS. Nguyễn Thanh Ngọc
