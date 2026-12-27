@@ -2,6 +2,18 @@
 
 Thiết kế hệ thống mã hóa và giải mã tích chập Viterbi hard-decision triển khai trên kit Digilent Arty A7-35T bằng Vivado 2022.2, điều khiển và quan sát qua VIO và ILA.
 
+---
+
+## Video Demo
+
+> Nhấn vào từng ảnh bên dưới để xem video demo trên YouTube (gồm 2 phần):
+
+| Phần 1 | Phần 2 |
+|:---:|:---:|
+| <a href="https://youtu.be/0b9MU6Fz7KM"><img src="demo1.png" width="400" alt="Phần 1"></a> | <a href="https://youtu.be/s4tPSo3kJ54"><img src="demo2.png" width="400" alt="Phần 2"></a> |
+
+---
+
 ## 1. Thông số thiết kế
 - Mã chập: tỷ lệ R = 1/2, chiều dài ràng buộc K = 3, 4 trạng thái (00, 01, 10, 11)
 - Đa thức sinh: (G1, G0) = (7, 5) hệ bát phân = (111, 101) hệ nhị phân
