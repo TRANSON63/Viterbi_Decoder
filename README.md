@@ -1,6 +1,6 @@
 # Viterbi Decoder trên FPGA Arty A7-35T
 
-Thiết kế hệ thống mã hóa và giải mã tích chập Viterbi triển khai trên kit Digilent Arty A7-35T bằng Vivado 2022.2, điều khiển và quan sát qua VIO và ILA.
+Thiết kế hệ thống mã hóa và giải mã tích chập Viterbi hard-decision triển khai trên kit Digilent Arty A7-35T bằng Vivado 2022.2, điều khiển và quan sát qua VIO và ILA.
 
 ---
 
@@ -10,7 +10,7 @@ Thiết kế hệ thống mã hóa và giải mã tích chập Viterbi triển k
 
 | Phần 1 | Phần 2 |
 |:---:|:---:|
-| <a href="https://youtu.be/0b9MU6Fz7KM"><img src="demo1.png" width="400" alt="Phần 1"></a> | <a href="https://youtu.be/s4tPSo3kJ54"><img src="demo2.png" width="400" alt="Phần 2"></a> |
+| <a href="https://youtu.be/0b9MU6Fz7KM"><img src="https://img.youtube.com/vi/0b9MU6Fz7KM/hqdefault.jpg" width="400" alt="Phần 1"></a> | <a href="https://youtu.be/s4tPSo3kJ54"><img src="https://img.youtube.com/vi/s4tPSo3kJ54/hqdefault.jpg" width="400" alt="Phần 2"></a> |
 
 ---
 
