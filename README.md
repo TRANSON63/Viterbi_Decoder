@@ -4,6 +4,14 @@ Thiết kế hệ thống mã hóa và giải mã tích chập Viterbi hard-deci
 
 ---
 
+## Báo cáo
+
+> Nhấn vào liên kết bên dưới để xem tài liệu báo cáo trên Google Drive:
+
+- [Xem Báo cáo chi tiết trên Google Drive](https://drive.google.com/drive/folders/1CKbA8eS4wc8reu0NxAz-V3IxT9VpEC9L)
+
+---
+
 ## Video Demo
 
 > Nhấn vào từng ảnh bên dưới để xem video demo trên YouTube (gồm 2 phần):
